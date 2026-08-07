@@ -1,0 +1,35 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <Compile Include="../../Source/MeppLiveEngine.Core/TimelineClock.cs" Link="TimelineClock.cs" />
+    <Compile Include="../../Source/MeppLiveEngine.Core/PositionValue.cs" Link="PositionValue.cs" />
+    <Compile Include="../../Source/MeppLiveEngine.Core/PositionKeyframe.cs" Link="PositionKeyframe.cs" />
+    <Compile Include="../../Source/MeppLiveEngine.Core/PositionTrack.cs" Link="PositionTrack.cs" />
+    <Compile Include="../../Source/MeppLiveEngine.Core/IPositionTarget.cs" Link="IPositionTarget.cs" />
+    <Compile Include="../../Source/MeppLiveEngine.Core/PositionTargetBinder.cs" Link="PositionTargetBinder.cs" />
+    <Compile Include="../../Source/MeppLiveEngine.Core/PositionPlaybackEngine.cs" Link="PositionPlaybackEngine.cs" />
+    <Compile Include="../../Source/MeppLiveEngine.Core/MultiPositionPlaybackEngine.cs" Link="MultiPositionPlaybackEngine.cs" />
+    <Compile Include="../../Source/MeppLiveEngine.Core/RotationValue.cs" Link="RotationValue.cs" />
+    <Compile Include="../../Source/MeppLiveEngine.Core/RotationKeyframe.cs" Link="RotationKeyframe.cs" />
+    <Compile Include="../../Source/MeppLiveEngine.Core/RotationTrack.cs" Link="RotationTrack.cs" />
+    <Compile Include="../../Source/MeppLiveEngine.Core/IRotationTarget.cs" Link="IRotationTarget.cs" />
+    <Compile Include="../../Source/MeppLiveEngine.Core/RotationTargetBinder.cs" Link="RotationTargetBinder.cs" />
+    <Compile Include="../../Source/MeppLiveEngine.Core/PerformerPlaybackEngine.cs" Link="PerformerPlaybackEngine.cs" />
+    <Compile Include="../../Source/MeppLiveEngine.Core/PerformerTimeline.cs" Link="PerformerTimeline.cs" />
+    <Compile Include="../../Source/MeppLiveEngine.Core/CompactMotionChunk.cs" Link="CompactMotionChunk.cs" />
+    <Compile Include="../../Source/MeppLiveEngine.Core/DelayedPresentationClock.cs" Link="DelayedPresentationClock.cs" />
+    <Compile Include="../../Source/MeppLiveEngine.Core/MotionChunkSequenceBuffer.cs" Link="MotionChunkSequenceBuffer.cs" />
+    <Compile Include="../../Source/MeppLiveEngine.Core/BufferedPresentationScheduler.cs" Link="BufferedPresentationScheduler.cs" />
+    <Compile Include="../../Source/MeppLiveEngine.Core/PresentationMotionChunk.cs" Link="PresentationMotionChunk.cs" />
+    <Compile Include="../../Source/MeppLiveEngine.Core/PresentationMotionWindow.cs" Link="PresentationMotionWindow.cs" />
+    <Compile Include="../../Source/MeppLiveEngine.Serialization/PerformerTimelineJsonSerializer.cs" Link="PerformerTimelineJsonSerializer.cs" />
+    <Compile Include="../../Source/MeppLiveEngine.Serialization/PresentationMotionChunkJsonSerializer.cs" Link="PresentationMotionChunkJsonSerializer.cs" />
+    <Compile Include="../../Source/MeppLiveEngine.Serialization/PresentationMotionWindowJsonSerializer.cs" Link="PresentationMotionWindowJsonSerializer.cs" />
+  </ItemGroup>
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+</Project>

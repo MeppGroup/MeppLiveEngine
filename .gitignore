@@ -1,0 +1,19 @@
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]in/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+ClientSimStorage/
+
+*.sln
+*.user
+*.unitypackage
+*.apk
+*.aab
+
+# Generated Udon and local Unity state are not part of the public snapshot.
+**/Assets/SerializedUdonPrograms/
+**/Assets/UdonSharp/

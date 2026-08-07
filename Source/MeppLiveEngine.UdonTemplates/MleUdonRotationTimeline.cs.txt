@@ -1,0 +1,62 @@
+using UdonSharp;
+using UnityEngine;
+
+/// <summary>
+/// Inspectorで設定した回転キーフレームを保持し、指定時刻の回転を評価します。
+/// 通信・ネットワーク同期は行いません。
+/// </summary>
+public class MleUdonRotationTimeline : UdonSharpBehaviour
+{
+    [SerializeField]
+    private float[] keyframeTimes;
+
+    [SerializeField]
+    private Quaternion[] keyframeRotations;
+
+    public bool HasValidKeyframes()
+    {
+        return keyframeTimes != null
+            && keyframeRotations != null
+            && keyframeTimes.Length > 0
+            && keyframeTimes.Length == keyframeRotations.Length;
+    }
+
+    public Quaternion EvaluateRotation(float time)
+    {
+        if (!HasValidKeyframes())
+        {
+            return Quaternion.identity;
+        }
+
+        if (time <= keyframeTimes[0])
+        {
+            return keyframeRotations[0];
+        }
+
+        int lastIndex = keyframeTimes.Length - 1;
+        if (time >= keyframeTimes[lastIndex])
+        {
+            return keyframeRotations[lastIndex];
+        }
+
+        for (int index = 0; index < lastIndex; index++)
+        {
+            float fromTime = keyframeTimes[index];
+            float toTime = keyframeTimes[index + 1];
+
+            if (time <= toTime)
+            {
+                float duration = toTime - fromTime;
+                if (duration <= 0.0f)
+                {
+                    return keyframeRotations[index + 1];
+                }
+
+                float ratio = (time - fromTime) / duration;
+                return Quaternion.Lerp(keyframeRotations[index], keyframeRotations[index + 1], ratio);
+            }
+        }
+
+        return keyframeRotations[lastIndex];
+    }
+}
